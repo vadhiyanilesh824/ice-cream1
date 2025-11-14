@@ -179,7 +179,7 @@
                 </div>
 
 
-                <div class="carousel-item text-center">
+]                <div class="carousel-item text-center">
                     <p class="testimonial_text">"Ice cream quality is very good, service fast aur staff friendly hai."</p>
                     <h4 class="client_name">Rahul Sharma</h4>
                     <div class="client_img">
@@ -210,6 +210,5 @@
         </div>
     </div>
 </div>
-<!-- testimonial section end -->
 
 @endsection
