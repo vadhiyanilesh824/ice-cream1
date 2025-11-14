@@ -178,7 +178,7 @@
                     </div>
                 </div>
 
-                <!-- Second Testimonial -->
+
                 <div class="carousel-item text-center">
                     <p class="testimonial_text">"Ice cream quality is very good, service fast aur staff friendly hai."</p>
                     <h4 class="client_name">Rahul Sharma</h4>
